@@ -1,9 +1,14 @@
 domain_set:
   - ai.google.dev
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -37,6 +42,7 @@ domain_set:
   - production-copilot-host-westus.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
   - servd-anthropic-website.b-cdn.net
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
 domain_suffix_set:
   - agentclientprotocol.com
@@ -52,11 +58,13 @@ domain_suffix_set:
   - anthropic.team
   - antigravity-unleash.goog
   - antigravity.google
+  - antigravity.google.com
   - antspace.dev
   - anythingllm.com
   - arena.ai
   - artificialanalysis.ai
   - bard.google.com
+  - bolt.new
   - cerebras.ai
   - chat.com
   - chatbotclaude.com
@@ -125,6 +133,7 @@ domain_suffix_set:
   - envatousercontent.com
   - flow.google
   - flow.google.com
+  - g.ai
   - gateway.ai.cloudflare.com
   - geller-pa.googleapis.com
   - gemini.google
@@ -159,6 +168,9 @@ domain_suffix_set:
   - liveperson.net
   - llama.com
   - lmstudio.ai
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - lpsnmedia.net
   - magnific.com
@@ -191,6 +203,7 @@ domain_suffix_set:
   - openai.com
   - openai.com.cdn.cloudflare.net
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - openart.ai
   - openclaw.ai
@@ -207,6 +220,7 @@ domain_suffix_set:
   - proactivebackend-pa.googleapis.com
   - qoder.com
   - qwen.ai
+  - qwen.com
   - qwenlm.ai
   - robinfrontend-pa.googleapis.com
   - searchgpt.com
@@ -214,7 +228,10 @@ domain_suffix_set:
   - sora.com
   - spicywriter.com
   - stitch.withgoogle.com
+  - suno.ai
+  - suno.com
   - syntx.ai
+  - tabbit.ai
   - talkai.info
   - tapnow.ai
   - themeforest.net
@@ -222,6 +239,9 @@ domain_suffix_set:
   - tripo3d.ai
   - turn.livekit.cloud
   - typesafe.ai
+  - undetectable.ai
+  - v0.app
+  - v0.dev
   - vibes.ai
   - windsurf.build
   - windsurf.com
